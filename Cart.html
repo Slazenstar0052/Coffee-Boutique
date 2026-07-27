@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Shopping Cart | Luxury Coffee Boutique</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+    HEADER
+    ========================== -->
+
+    <header>
+
+        <div class="container">
+
+            <div class="logo">
+
+                <a href="index.html">
+
+                    Luxury<span>Coffee</span>
+
+                </a>
+
+            </div>
+
+            <nav>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="coffee.html">Coffee Selection</a></li>
+
+                    <li><a href="equipment.html">Brewing Equipment</a></li>
+
+                    <li><a href="cart.html" class="active">Shopping Cart</a></li>
+
+                    <li><a href="events.html">Events & Workshops</a></li>
+
+                    <li><a href="offers.html">Special Offers</a></li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ==========================
+    HERO
+    ========================== -->
+
+    <section class="coffee-hero">
+
+        <div class="container">
+
+            <div class="hero-text">
+
+                <h1>Shopping Cart</h1>
+
+                <p>
+
+                    Review your selected coffee products and brewing
+                    equipment before proceeding to checkout.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="coffee.html" class="btn">
+
+                        Continue Shopping
+
+                    </a>
+
+                    <a href="#order-summary" class="btn btn-outline">
+
+                        View Summary
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+    SHOPPING CART
+    ========================== -->
+
+    <section class="cart-page">
+
+        <div class="container">
+
+            <div class="page-header">
+
+                <h2>Your Shopping Basket</h2>
+
+                <p>
+
+                    Review your selected coffee products and brewing
+                    equipment before placing your order.
+
+                </p>
+
+            </div>
+
+            <div class="cart-container">
+
+                <!-- ==========================
+                    CART TABLE
+                ========================== -->
+
+                <table class="cart-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Product</th>
+
+                            <th>Image</th>
+
+                            <th>Price</th>
+
+                            <th>Quantity</th>
+
+                            <th>Total</th>
+
+                            <th>Remove</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="cart-items">
+
+                        <!-- ================= PRODUCT 1 ================= -->
+
+                        <tr>
+
+                            <td>
+
+                                Italian Espresso
+
+                                <br>
+
+                                <small>Premium Coffee</small>
+
+                            </td>
+
+                            <td>
+
+                                <img src="Italian-Espresso.webp"
+
+                                    alt="Italian Espresso">
+
+                            </td>
+
+                            <td>$5.99</td>
+
+                            <td>
+
+                                <div class="quantity">
+
+                                    <button class="qty-minus">−</button>
+
+                                    <span>1</span>
+
+                                    <button class="qty-plus">+</button>
+
+                                </div>
+
+                            </td>
+
+                            <td>$5.99</td>
+
+                            <td>
+
+                                <button class="remove-btn">
+
+                                    Remove
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <!-- ================= PRODUCT 2 ================= -->
+
+                        <tr>
+
+                            <td>
+
+                                French Press
+
+                                <br>
+
+                                <small>Brewing Equipment</small>
+
+                            </td>
+
+                            <td>
+
+                                <img src="French-press.jpg"
+
+                                    alt="French Press">
+
+                            </td>
+
+                            <td>$35.99</td>
+
+                            <td>
+
+                                <div class="quantity">
+
+                                    <button class="qty-minus">−</button>
+
+                                    <span>1</span>
+
+                                    <button class="qty-plus">+</button>
+
+                                </div>
+
+                            </td>
+
+                            <td>$35.99</td>
+
+                            <td>
+
+                                <button class="remove-btn">
+
+                                    Remove
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <!-- ================= PRODUCT 3 ================= -->
+
+                        <tr>
+
+                            <td>
+
+                                Caramel Latte
+
+                                <br>
+
+                                <small>Premium Coffee</small>
+
+                            </td>
+
+                            <td>
+
+                                <img src="Caramel-Latte.webp"
+
+                                    alt="Caramel Latte">
+
+                            </td>
+
+                            <td>$6.99</td>
+
+                            <td>
+
+                                <div class="quantity">
+
+                                    <button class="qty-minus">−</button>
+
+                                    <span>2</span>
+
+                                    <button class="qty-plus">+</button>
+
+                                </div>
+
+                            </td>
+
+                            <td>$13.98</td>
+
+                            <td>
+
+                                <button class="remove-btn">
+
+                                    Remove
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <!-- ================= PRODUCT 4 ================= -->
+
+                        <tr>
+
+                            <td>
+
+                                Coffee Grinder
+
+                                <br>
+
+                                <small>Brewing Equipment</small>
+
+                            </td>
+
+                            <td>
+
+                                <img src="Coffee-grinder.jpg"
+
+                                    alt="Coffee Grinder">
+
+                            </td>
+
+                            <td>$89.99</td>
+
+                            <td>
+
+                                <div class="quantity">
+
+                                    <button class="qty-minus">−</button>
+
+                                    <span>1</span>
+
+                                    <button class="qty-plus">+</button>
+
+                                </div>
+
+                            </td>
+
+                            <td>$89.99</td>
+
+                            <td>
+
+                                <button class="remove-btn">
+
+                                    Remove
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+                <!-- ==========================
+                    ORDER SUMMARY
+                ========================== -->
+
+                <div class="cart-summary" id="order-summary">
+
+                    <div class="summary-box">
+
+                        <h2>Order Summary</h2>
+
+                        <div class="summary-row">
+
+                            <span>Subtotal</span>
+
+                            <span>$0.00</span>
+
+                        </div>
+
+                        <div class="summary-row">
+
+                            <span>Discount</span>
+
+                            <span>-$0.00</span>
+
+                        </div>
+
+                        <div class="summary-row">
+
+                            <span>Delivery Fee</span>
+
+                            <span>$0.00</span>
+
+                        </div>
+
+                        <div class="summary-total">
+
+                            <span>Total</span>
+
+                            <span>$0.00</span>
+
+                        </div>
+
+                        <br>
+
+                        <button class="checkout-btn">
+
+                            Proceed to Checkout
+
+                        </button>
+
+                        <br><br>
+
+                        <a href="coffee.html"
+
+                        class="btn-small">
+
+                            Continue Shopping
+
+                        </a>
+
+                        <button class="btn-small remove-btn"
+
+                                id="clear-cart">
+
+                            Clear Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+    FEATURES
+    ========================== -->
+
+    <section class="services">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Why Shop With Us?</h2>
+
+                <p>
+
+                    We provide premium coffee, professional brewing equipment,
+                    secure online shopping and reliable delivery services.
+
+                </p>
+
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-award fa-3x"></i>
+
+                    <h3>Premium Quality</h3>
+
+                    <p>
+
+                        Every coffee bean and brewing accessory is carefully
+                        selected to guarantee outstanding quality.
+
+                    </p>
+
+                </div>
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-lock fa-3x"></i>
+
+                    <h3>Secure Shopping</h3>
+
+                    <p>
+
+                        Shop confidently using our secure ordering process
+                        designed to protect every customer.
+
+                    </p>
+
+                </div>
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-truck-fast fa-3x"></i>
+
+                    <h3>Fast Delivery</h3>
+
+                    <p>
+
+                        Fresh coffee and equipment delivered quickly
+                        throughout the country.
+
+                    </p>
+
+                </div>
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-headset fa-3x"></i>
+
+                    <h3>24/7 Customer Support</h3>
+
+                    <p>
+
+                        Friendly customer service ready to assist you
+                        whenever you need help.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+    CUSTOMER SUPPORT
+    ========================== -->
+
+    <section class="about">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Need Shopping Assistance?</h2>
+
+                <p>
+
+                    Our support team is ready to assist with product
+                    recommendations, order tracking and delivery enquiries.
+
+                </p>
+
+            </div>
+
+            <div class="about-grid">
+
+                <div>
+
+                    <img src="Customer-Support.webp"
+
+                        alt="Customer Support">
+
+                </div>
+
+                <div>
+
+                    <h3>Secure Online Shopping</h3>
+
+                    <p>
+
+                        Shop safely using our secure checkout system.
+
+                    </p>
+
+                    <h3>Fast Delivery</h3>
+
+                    <p>
+
+                        Fresh coffee delivered directly to your doorstep.
+
+                    </p>
+
+                    <h3>Money Back Guarantee</h3>
+
+                    <p>
+
+                        Eligible products are covered by our simple
+                        return policy.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="coffee.html"
+
+                        class="btn">
+
+                            Continue Shopping
+
+                        </a>
+
+                        <a href="events.html"
+
+                        class="btn btn-outline">
+
+                            Coffee Workshops
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+    NEWSLETTER
+    ========================== -->
+
+    <section class="newsletter">
+
+        <div class="container">
+
+            <h2>Subscribe for Exclusive Offers</h2>
+
+            <p>
+
+                Receive exclusive discounts, new arrivals,
+                coffee tips and seasonal promotions.
+
+            </p>
+
+            <form id="newsletterForm">
+
+                <input
+
+                    type="email"
+
+                    id="newsletterEmail"
+
+                    placeholder="Enter your email address"
+
+                    required
+
+                >
+
+                <button type="submit">
+
+                    Subscribe Now
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+    FOOTER
+    ========================== -->
+
+    <footer>
+
+    <div class="container footer-grid">
+
+    <div>
+
+    <h3>Luxury Coffee Boutique</h3>
+
+    <p>
+
+    Providing premium coffee,
+    professional brewing equipment,
+    coffee workshops and excellent
+    customer service.
+
+    </p>
+
+    </div>
+
+    <div>
+
+    <h3>Quick Links</h3>
+
+    <ul>
+
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="coffee.html">Coffee Selection</a></li>
+
+    <li><a href="equipment.html">Brewing Equipment</a></li>
+
+    <li><a href="cart.html">Shopping Cart</a></li>
+
+    <li><a href="events.html">Events & Workshops</a></li>
+
+    <li><a href="offers.html">Special Offers</a></li>
+
+    </ul>
+
+    </div>
+
+    <div>
+
+    <h3>Contact Us</h3>
+
+    <p>
+
+    <i class="fa-solid fa-envelope"></i>
+
+    <a href="mailto:info@luxurycoffee.com">
+
+    info@luxurycoffee.com
+
+    </a>
+
+    </p>
+
+    <p>
+
+    <i class="fa-solid fa-phone"></i>
+
+    <a href="tel:+265999000000">
+
+    +265 999 000 000
+
+    </a>
+
+    </p>
+
+    <p>
+
+    <i class="fa-solid fa-location-dot"></i>
+
+    <a href="https://maps.google.com/?q=Blantyre,Malawi"
+
+    target="_blank">
+
+    Blantyre, Malawi
+
+    </a>
+
+    </p>
+
+    </div>
+
+    <div>
+
+    <h3>Opening Hours</h3>
+
+    <p>Monday – Friday</p>
+
+    <p>08:00 AM – 06:00 PM</p>
+
+    <br>
+
+    <p>Saturday</p>
+
+    <p>09:00 AM – 04:00 PM</p>
+
+    <br>
+
+    <p>Sunday – Closed</p>
+
+    </div>
+
+    <div>
+
+    <h3>Follow Us</h3>
+
+    <p>
+
+    <a href="https://www.facebook.com" target="_blank">
+
+    <i class="fa-brands fa-facebook-f"></i>
+
+    </a>
+
+    <a href="https://www.instagram.com" target="_blank">
+
+    <i class="fa-brands fa-instagram"></i>
+
+    </a>
+
+    <a href="https://www.x.com" target="_blank">
+
+    <i class="fa-brands fa-x-twitter"></i>
+
+    </a>
+
+    <a href="https://www.youtube.com" target="_blank">
+
+    <i class="fa-brands fa-youtube"></i>
+
+    </a>
+
+    </p>
+
+    </div>
+
+    </div>
+
+    <div class="copyright">
+
+    <p>
+
+    © 2026 Luxury Coffee Boutique.
+    All Rights Reserved.
+
+    </p>
+
+    </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

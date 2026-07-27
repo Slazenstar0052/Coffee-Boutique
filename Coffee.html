@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coffee Selection | Luxury Coffee Boutique</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+
+    <link href="style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+   <!-- ===========================
+     HEADER
+    ============================ -->
+
+    <header>
+
+    <div class="container">
+
+        <div class="logo">
+
+            <a href="index.html">
+
+                Luxury<span>Coffee</span>
+
+            </a>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="coffee.html" class="active">Coffee Selection</a></li>
+
+                <li><a href="equipment.html">Brewing Equipment</a></li>
+
+                <li><a href="cart.html">Shopping Cart</a></li>
+
+                <li><a href="events.html">Events & Workshops</a></li>
+
+                <li><a href="offers.html">Special Offers</a></li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+    </header>
+
+    <!-- ===========================
+     HERO SECTION
+    ============================ -->
+
+    <section class="coffee-hero">
+
+    <div class="container">
+
+        <div class="hero-text">
+
+            <h1>Premium Coffee Collection</h1>
+
+            <p>
+
+                Discover handcrafted coffee prepared from the world's finest
+                Arabica and Robusta beans. Every blend is carefully roasted
+                to deliver exceptional flavour, aroma and freshness.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#coffee-products" class="btn">
+
+                    Browse Coffee
+
+                </a>
+
+                <a href="offers.html" class="btn btn-outline">
+
+                    View Special Offers
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+    <!-- ===========================
+     SEARCH
+    ============================ -->
+
+    <section class="search-section">
+
+        <div class="container">
+
+            <h2>
+
+                Find Your Favourite Coffee
+
+            </h2>
+
+            <p>
+
+                Search our premium collection of handcrafted coffee drinks.
+
+            </p>
+
+            <div class="search-box">
+
+                <input
+
+                    type="text"
+
+                    id="searchInput"
+
+                    placeholder="Search coffee by name..."
+
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+   <!-- ===========================
+     CATEGORY FILTER
+    ============================ -->
+
+    <section class="category-section">
+
+        <h1>Browse Coffee Category</h1>
+
+        <div class="container">
+
+            <div class="filter-buttons">
+
+                <button
+                    class="active-filter"
+                    data-category="all">
+
+                    All Coffee
+
+                </button>
+
+                <button
+                    data-category="espresso">
+
+                    Espresso
+
+                </button>
+
+                <button
+                    data-category="latte">
+
+                    Latte
+
+                </button>
+
+                <button
+                    data-category="cappuccino">
+
+                    Cappuccino
+
+                </button>
+
+                <button
+                    data-category="mocha">
+
+                    Mocha
+
+                </button>
+
+                <button
+                    data-category="coldbrew">
+
+                    Cold Brew
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+   <!-- ===========================
+     PRODUCT CATALOGUE
+=========================== -->
+
+    <section class="coffee-page" id="coffee-products">
+
+        <div class="container">
+
+            <div class="page-header">
+
+                <h2>Our Signature Coffee Blends</h2>
+
+                <p>
+
+                    Choose from our carefully selected range of premium coffee drinks.
+                    Every blend is freshly roasted and prepared to deliver an
+                    unforgettable coffee experience.
+
+                </p>
+
+            </div>
+
+            <div class="coffee-grid">
+
+                <!-- ================= PRODUCT 1 ================= -->
+
+                <article class="coffee-card" data-category="espresso">
+
+                    <img src="Italian-Espresso.webp" alt="Italian Espresso">
+
+                    <div class="coffee-info">
+
+                        <span class="badge hot">Best Seller</span>
+
+                        <h3>Italian Espresso</h3>
+
+                        <p>
+
+                            <strong>Origin:</strong> Italy<br>
+
+                            <strong>Roast:</strong> Dark Roast
+
+                        </p>
+
+                        <p>
+
+                            Rich espresso with intense aroma, smooth crema
+                            and bold flavour.
+
+                        </p>
+
+                        <div class="coffee-price">$5.99</div>
+
+                        <div class="product-buttons">
+
+                            <a href="#" class="btn-small">
+
+                                View Details
+
+                            </a>
+
+                            <button
+                                class="btn-small add-cart"
+                                data-name="Italian Espresso"
+                                data-price="5.99">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- ================= PRODUCT 2 ================= -->
+
+                <article class="coffee-card" data-category="latte">
+
+                    <img src="Caramel-Latte.webp" alt="Caramel Latte">
+
+                    <div class="coffee-info">
+
+                        <span class="badge new">New</span>
+
+                        <h3>Caramel Latte</h3>
+
+                        <p>
+
+                            <strong>Origin:</strong> Brazil<br>
+
+                            <strong>Roast:</strong> Medium Roast
+
+                        </p>
+
+                        <p>
+
+                            Espresso blended with steamed milk and rich
+                            caramel flavour.
+
+                        </p>
+
+                        <div class="coffee-price">$6.99</div>
+
+                        <div class="product-buttons">
+
+                            <a href="#" class="btn-small">
+
+                                View Details
+
+                            </a>
+
+                            <button
+                                class="btn-small add-cart"
+                                data-name="Caramel Latte"
+                                data-price="6.99">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- ================= PRODUCT 3 ================= -->
+
+                <article class="coffee-card" data-category="cappuccino">
+
+                    <img src="Cappuccino.webp" alt="Cappuccino">
+
+                    <div class="coffee-info">
+
+                        <span class="badge best">Premium</span>
+
+                        <h3>Cappuccino</h3>
+
+                        <p>
+
+                            <strong>Origin:</strong> Ethiopia<br>
+
+                            <strong>Roast:</strong> Medium Dark
+
+                        </p>
+
+                        <p>
+
+                            Traditional cappuccino topped with silky milk
+                            foam and rich espresso.
+
+                        </p>
+
+                        <div class="coffee-price">$6.50</div>
+
+                        <div class="product-buttons">
+
+                            <a href="#" class="btn-small">
+
+                                View Details
+
+                            </a>
+
+                            <button
+                                class="btn-small add-cart"
+                                data-name="Cappuccino"
+                                data-price="6.50">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- ================= PRODUCT 4 ================= -->
+
+                <article class="coffee-card" data-category="mocha">
+
+                    <img src="Chocolate-Mocha.webp" alt="Chocolate Mocha">
+
+                    <div class="coffee-info">
+
+                        <span class="badge hot">Popular</span>
+
+                        <h3>Chocolate Mocha</h3>
+
+                        <p>
+
+                            <strong>Origin:</strong> Colombia<br>
+
+                            <strong>Roast:</strong> Medium Roast
+
+                        </p>
+
+                        <p>
+
+                            Premium espresso blended with chocolate and
+                            creamy steamed milk.
+
+                        </p>
+
+                        <div class="coffee-price">$7.25</div>
+
+                        <div class="product-buttons">
+
+                            <a href="#" class="btn-small">
+
+                                View Details
+
+                            </a>
+
+                            <button
+                                class="btn-small add-cart"
+                                data-name="Chocolate Mocha"
+                                data-price="7.25">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- ================= PRODUCT 5 ================= -->
+
+                <article class="coffee-card" data-category="espresso">
+
+                    <img src="Americano.webp" alt="Americano">
+
+                    <div class="coffee-info">
+
+                        <span class="badge new">Fresh</span>
+
+                        <h3>Americano</h3>
+
+                        <p>
+
+                            <strong>Origin:</strong> Kenya<br>
+
+                            <strong>Roast:</strong> Dark Roast
+
+                        </p>
+
+                        <p>
+
+                            Smooth espresso combined with hot water for a
+                            perfectly balanced flavour.
+
+                        </p>
+
+                        <div class="coffee-price">$5.50</div>
+
+                        <div class="product-buttons">
+
+                            <a href="#" class="btn-small">
+
+                                View Details
+
+                            </a>
+
+                            <button
+                                class="btn-small add-cart"
+                                data-name="Americano"
+                                data-price="5.50">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- ================= PRODUCT 6 ================= -->
+
+                <article class="coffee-card" data-category="coldbrew">
+
+                    <img src="Cold-Brew.webp" alt="Cold Brew">
+
+                    <div class="coffee-info">
+
+                        <span class="badge best">Cold Favourite</span>
+
+                        <h3>Cold Brew</h3>
+
+                        <p>
+
+                            <strong>Origin:</strong> Guatemala<br>
+
+                            <strong>Roast:</strong> Medium Roast
+
+                        </p>
+
+                        <p>
+
+                            Slow brewed for over twelve hours to create a
+                            naturally sweet and refreshing coffee.
+
+                        </p>
+
+                        <div class="coffee-price">$6.95</div>
+
+                        <div class="product-buttons">
+
+                            <a href="#" class="btn-small">
+
+                                View Details
+
+                            </a>
+
+                            <button
+                                class="btn-small add-cart"
+                                data-name="Cold Brew"
+                                data-price="6.95">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+     WHY CHOOSE OUR COFFEE
+    =========================== -->
+
+    <section class="services">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Why Choose Our Coffee?</h2>
+
+                <p>
+
+                    We are committed to providing premium coffee products,
+                    exceptional customer service and an unforgettable coffee experience.
+
+                </p>
+
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-seedling fa-3x"></i>
+
+                    <h3>Premium Coffee Beans</h3>
+
+                    <p>
+
+                        Carefully selected Arabica and Robusta beans sourced
+                        from trusted coffee farms around the world.
+
+                    </p>
+
+                </div>
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-fire-flame-curved fa-3x"></i>
+
+                    <h3>Freshly Roasted</h3>
+
+                    <p>
+
+                        Every batch is roasted regularly to preserve freshness,
+                        aroma and exceptional flavour.
+
+                    </p>
+
+                </div>
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-leaf fa-3x"></i>
+
+                    <h3>Ethically Sourced</h3>
+
+                    <p>
+
+                        Supporting sustainable farming while ensuring premium
+                        coffee quality for every customer.
+
+                    </p>
+
+                </div>
+
+                <div class="service-box">
+
+                    <i class="fa-solid fa-headset fa-3x"></i>
+
+                    <h3>Customer Support</h3>
+
+                    <p>
+
+                        Our experienced team is always available to help you
+                        choose the perfect coffee blend.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+        COFFEE FACTS
+    =========================== -->
+
+    <section class="stats">
+
+        <div class="container">
+
+            <div class="stat-box">
+
+                <h2>40+</h2>
+
+                <p>Premium Coffee Blends</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>15+</h2>
+
+                <p>Countries of Origin</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>5,000+</h2>
+
+                <p>Happy Customers</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>99%</h2>
+
+                <p>Customer Satisfaction</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+        NEWSLETTER
+    =========================== -->
+
+    <section class="newsletter">
+
+        <div class="container">
+
+            <h2>Stay Updated</h2>
+
+            <p>
+
+                Subscribe to receive exclusive offers,
+                new coffee arrivals, brewing tips
+                and upcoming workshop announcements.
+
+            </p>
+
+            <form id="newsletterForm">
+
+                <input
+
+                    type="email"
+
+                    id="newsletterEmail"
+
+                    placeholder="Enter your email address"
+
+                    required
+
+                >
+
+                <button type="submit">
+
+                    Subscribe Now
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+        FOOTER
+    =========================== -->
+
+    <footer>
+
+        <div class="container footer-grid">
+
+            <!-- About -->
+
+            <div>
+
+                <h3>Luxury Coffee Boutique</h3>
+
+                <p>
+
+                    Delivering premium coffee experiences through
+                    freshly roasted coffee beans, handcrafted drinks,
+                    brewing equipment and exceptional customer service.
+
+                </p>
+
+            </div>
+
+            <!-- Quick Links -->
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="coffee.html">Coffee Selection</a></li>
+
+                    <li><a href="equipment.html">Brewing Equipment</a></li>
+
+                    <li><a href="cart.html">Shopping Cart</a></li>
+
+                    <li><a href="events.html">Events & Workshops</a></li>
+
+                    <li><a href="offers.html">Special Offers</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div>
+
+                <h3>Contact Us</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="mailto:info@luxurycoffee.com">
+
+                        info@luxurycoffee.com
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="tel:+265999000000">
+
+                        +265 999 000 000
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <a href="https://maps.google.com/?q=Blantyre,Malawi"
+
+                    target="_blank">
+
+                        Blantyre, Malawi
+
+                    </a>
+
+                </p>
+
+            </div>
+
+            <!-- Opening Hours -->
+
+            <div>
+
+                <h3>Opening Hours</h3>
+
+                <p>Monday – Friday</p>
+
+                <p>08:00 AM – 06:00 PM</p>
+
+                <br>
+
+                <p>Saturday</p>
+
+                <p>09:00 AM – 04:00 PM</p>
+
+                <br>
+
+                <p>Sunday – Closed</p>
+
+            </div>
+
+            <!-- Social -->
+
+            <div>
+
+                <h3>Follow Us</h3>
+
+                <p>
+
+                <a href="https://facebook.com" target="_blank">
+
+                <i class="fab fa-facebook fa-2x"></i>
+
+                </a>
+
+                <a href="https://instagram.com" target="_blank">
+
+                <i class="fab fa-instagram fa-2x"></i>
+
+                </a>
+
+                <a href="https://x.com" target="_blank">
+
+                <i class="fab fa-x-twitter fa-2x"></i>
+
+                </a>
+
+                <a href="https://youtube.com" target="_blank">
+
+                <i class="fab fa-youtube fa-2x"></i>
+                </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>
+
+                © 2026 Luxury Coffee Boutique. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ===========================
+        JAVASCRIPT FILES
+    =========================== -->
+
+    <script src="js/script.js"></script>
+
+    <script src="js/search.js"></script>
+
+    <script src="js/cart.js"></script>
+
+</body>
+
+</html>
